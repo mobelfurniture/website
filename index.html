@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobel Furniture</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #f9f9f9;
+}
+
+/* NAVBAR */
+header {
+  position: sticky;
+  top: 0;
+  background: #1f1f1f;
+  padding: 15px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 1000;
+}
+
+header h2 {
+  color: #c59d5f;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #c59d5f;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+  url('https://images.unsplash.com/photo-1492724441997-5dc865305da7');
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  padding: 60px;
+  color: white;
+}
+
+.hero h1 {
+  font-size: 55px;
+}
+
+.hero p {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.btn {
+  background: #c59d5f;
+  padding: 12px 30px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 60px;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 40px;
+}
+
+/* CARDS */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  flex: 1;
+  min-width: 250px;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  transition: 0.3s;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+/* GALLERY */
+.gallery img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* CONTACT */
+form input, form textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+}
+
+form button {
+  background: #c59d5f;
+  color: white;
+  border: none;
+  padding: 12px;
+  width: 100%;
+}
+
+/* FOOTER */
+footer {
+  background: #1f1f1f;
+  color: white;
+  padding: 20px;
+}
+
+/* WHATSAPP BUTTON */
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 20px;
+}
+
+/* RESPONSIVE */
+@media(max-width: 768px) {
+  .hero h1 {
+    font-size: 35px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>Mobel Furniture</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#products">Products</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div>
+    <h1>Premium Office Furniture</h1>
+    <p>Transform your workspace with modern, custom designs</p>
+    <a href="#contact" class="btn">Get a Quote</a>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section" id="products">
+  <h2>Our Products</h2>
+  <div class="cards">
+    <div class="card">Executive Tables</div>
+    <div class="card">Workstations</div>
+    <div class="card">Office Chairs</div>
+    <div class="card">Storage Cabinets</div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+  <h2>Our Work</h2>
+  <div class="cards gallery">
+    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c">
+    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+    <img src="https://images.unsplash.com/photo-1487014679447-9f8336841d58">
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="section" id="services">
+  <h2>Services</h2>
+  <div class="cards">
+    <div class="card">Custom Furniture</div>
+    <div class="card">Repair & Upholstery</div>
+    <div class="card">Office Setup</div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <h2>Contact Us</h2>
+  <form>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <button>Send Message</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2026 Mobel Furniture | Karachi</p>
+</footer>
+
+<!-- WhatsApp -->
+<a href="https://wa.me/92XXXXXXXXXX" class="whatsapp">💬</a>
+
+</body>
+</html>
